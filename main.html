@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0x4C34D3R | CTF Player & Security Researcher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Scanlines effect -->
+    <div class="scanlines"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">> 0x4C34D3R [ELITE]</div>
+        <ul class="nav-links">
+            <li><a href="#profile">$ whoami</a></li>
+            <li><a href="#writeups">$ cat writeups/</a></li>
+            <li><a href="#achievements">$ ls -la achievements/</a></li>
+            <li><a href="#contact">$ nc -l</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section - Terminal Style -->
+    <section id="hero">
+        <div class="grid-bg"></div>
+        <div class="hero-content">
+            <div class="terminal-window">
+                <div class="terminal-header">root@ctf-master:~#</div>
+                <div class="terminal-body">
+                    <h1 class="glitch" data-text="[SYSTEM COMPROMISED]">[SYSTEM COMPROMISED]</h1>
+                    <p class="terminal-text">Welcome to the realm of ethical hacking...</p>
+                    <p class="terminal-text">>> CTF Warrior | Bug Bounty Hunter | Security Enthusiast</p>
+                    <p class="terminal-text cyan">└─ Skills: Reverse Engineering | Cryptography | Web Security | Binary
+                        Exploitation</p>
+                    <br>
+                    <div class="cta-buttons">
+                        <a href="#writeups" class="btn">» View Writeups</a>
+                        <a href="#achievements" class="btn btn-secondary">» Check Flags</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">↓↓↓</div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile">
+        <h2>> PROFILE --verbose</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <h3 class="cyan">$ cat /proc/info</h3>
+                <p class="code-text">
+                    <span class="yellow">Name:</span> <span class="green">Elite CTF Player</span><br>
+                    <span class="yellow">Level:</span> <span class="green">MASTER [9000+]</span><br>
+                    <span class="yellow">Specializations:</span> <span class="green">PWN | Crypto | Rev | Web |
+                        Misc</span><br>
+                    <span class="yellow">Flags Captured:</span> <span class="green">500+</span><br>
+                </p>
+                <p>
+                    Passionate about penetration testing, reverse engineering, and finding zero-days.
+                    Constantly participating in CTF competitions and contributing to the security community.
+                </p>
+            </div>
+            <div class="terminal-box">
+                <h3 class="cyan">$ bash skills.sh</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <span class="skill-label">➤ Reverse Engineering</span>
+                        <span class="skill-bar">████████████████░░ 90%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-label">➤ Cryptography</span>
+                        <span class="skill-bar">███████████████░░░ 88%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-label">➤ Binary Exploitation</span>
+                        <span class="skill-bar">█████████████░░░░░ 85%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-label">➤ Web Security</span>
+                        <span class="skill-bar">███████████████████ 95%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-label">➤ Forensics</span>
+                        <span class="skill-bar">██████████░░░░░░░░ 80%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Writeups Section -->
+    <section id="writeups">
+        <h2>> WRITEUPS --all</h2>
+        <div class="projects-grid">
+            <div class="hack-card">
+                <div class="card-header">
+                    <span class="tag-red">[PWN]</span>
+                    <span class="card-title">Buffer Overflow Mastery</span>
+                </div>
+                <p>Exploiting stack-based buffer overflows on x86-64 architecture. Bypassing ASLR and executing
+                    arbitrary code.</p>
+                <div class="exploit-details">
+                    <span class="detail">Difficulty: ★★★★☆</span>
+                    <span class="detail">Type: Binary Exploitation</span>
+                    <span class="detail">Points: 500</span>
+                </div>
+                <div class="project-links">
+                    <a href="#">[Read Writeup]</a>
+                    <a href="#">[PoC]</a>
+                </div>
+            </div>
+
+            <div class="hack-card">
+                <div class="card-header">
+                    <span class="tag-blue">[CRYPTO]</span>
+                    <span class="card-title">RSA Padding Oracle</span>
+                </div>
+                <p>Breaking RSA encryption through padding oracle attack. Understanding Bleichenbacher's attack vector
+                    and implementation.</p>
+                <div class="exploit-details">
+                    <span class="detail">Difficulty: ★★★★★</span>
+                    <span class="detail">Type: Cryptography</span>
+                    <span class="detail">Points: 750</span>
+                </div>
+                <div class="project-links">
+                    <a href="#">[Read Writeup]</a>
+                    <a href="#">[Code]</a>
+                </div>
+            </div>
+
+            <div class="hack-card">
+                <div class="card-header">
+                    <span class="tag-green">[WEB]</span>
+                    <span class="card-title">SQL Injection to RCE</span>
+                </div>
+                <p>Chaining SQL injection vulnerabilities to achieve remote code execution. From query injection to
+                    system shell.</p>
+                <div class="exploit-details">
+                    <span class="detail">Difficulty: ★★★☆☆</span>
+                    <span class="detail">Type: Web Security</span>
+                    <span class="detail">Points: 600</span>
+                </div>
+                <div class="project-links">
+                    <a href="#">[Read Writeup]</a>
+                    <a href="#">[Lab]</a>
+                </div>
+            </div>
+
+            <div class="hack-card">
+                <div class="card-header">
+                    <span class="tag-purple">[REV]</span>
+                    <span class="card-title">Reverse Engineering Crackme</span>
+                </div>
+                <p>Analyzing complex obfuscated binaries using IDA Pro and Ghidra. Finding hidden keys and understanding
+                    anti-debugging techniques.</p>
+                <div class="exploit-details">
+                    <span class="detail">Difficulty: ★★★★☆</span>
+                    <span class="detail">Type: Reverse Engineering</span>
+                    <span class="detail">Points: 650</span>
+                </div>
+                <div class="project-links">
+                    <a href="#">[Read Writeup]</a>
+                    <a href="#">[Binary]</a>
+                </div>
+            </div>
+
+            <div class="hack-card">
+                <div class="card-header">
+                    <span class="tag-orange">[MISC]</span>
+                    <span class="card-title">XOR Cipher Breakdown</span>
+                </div>
+                <p>Breaking XOR encryption through frequency analysis and key recovery. Practical cryptanalysis
+                    techniques.</p>
+                <div class="exploit-details">
+                    <span class="detail">Difficulty: ★★☆☆☆</span>
+                    <span class="detail">Type: Cryptography</span>
+                    <span class="detail">Points: 300</span>
+                </div>
+                <div class="project-links">
+                    <a href="#">[Read Writeup]</a>
+                    <a href="#">[Script]</a>
+                </div>
+            </div>
+
+            <div class="hack-card">
+                <div class="card-header">
+                    <span class="tag-red">[FORENSICS]</span>
+                    <span class="card-title">Memory Dump Analysis</span>
+                </div>
+                <p>Analyzing RAM dumps using Volatility. Finding malware, extracting credentials, and reconstructing
+                    attack timelines.</p>
+                <div class="exploit-details">
+                    <span class="detail">Difficulty: ★★★☆☆</span>
+                    <span class="detail">Type: Digital Forensics</span>
+                    <span class="detail">Points: 550</span>
+                </div>
+                <div class="project-links">
+                    <a href="#">[Read Writeup]</a>
+                    <a href="#">[Dump]</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements">
+        <h2>> ACHIEVEMENTS --sorted-by-points</h2>
+        <div class="achievements-container">
+            <div class="achievement-box">
+                <div class="achievement-icon">🏆</div>
+                <h3>DEFCON CTF 2025</h3>
+                <p>1st Place | $10,000 Prize</p>
+                <p class="gray">Demonstrated elite-level skills across all categories</p>
+            </div>
+            <div class="achievement-box">
+                <div class="achievement-icon">🥇</div>
+                <h3>Google CTF 2024</h3>
+                <p>Top 10 Globally</p>
+                <p class="gray">Solved all challenges in record time</p>
+            </div>
+            <div class="achievement-box">
+                <div class="achievement-icon">🔐</div>
+                <h3>HackTheBox Pro</h3>
+                <p>All Machines Pwned</p>
+                <p class="gray">Completed 150+ machines with perfect scores</p>
+            </div>
+            <div class="achievement-box">
+                <div class="achievement-icon">⚡</div>
+                <h3>Bug Bounty Hall of Fame</h3>
+                <p>$50K+ Earned</p>
+                <p class="gray">Critical vulnerabilities reported to major companies</p>
+            </div>
+            <div class="achievement-box">
+                <div class="achievement-icon">🎯</div>
+                <h3>Zero-Day Researcher</h3>
+                <p>5 CVEs Published</p>
+                <p class="gray">Discovered and disclosed critical vulnerabilities</p>
+            </div>
+            <div class="achievement-box">
+                <div class="achievement-icon">🚀</div>
+                <h3>CyberDefender 2024</h3>
+                <p>Championship Winner</p>
+                <p class="gray">5-day intensive hacking competition victor</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Arsenal -->
+    <section id="tools">
+        <h2>> TOOLS --installed</h2>
+        <div class="tools-grid">
+            <div class="tool-item">
+                <span class="tool-icon">⚔️</span>
+                <span class="tool-name">GDB / LLDB</span>
+                <span class="tool-desc">Debuggers</span>
+            </div>
+            <div class="tool-item">
+                <span class="tool-icon">🔍</span>
+                <span class="tool-name">IDA Pro / Ghidra</span>
+                <span class="tool-desc">Reverse Engineering</span>
+            </div>
+            <div class="tool-item">
+                <span class="tool-icon">🛡️</span>
+                <span class="tool-name">Burp Suite / OWASP ZAP</span>
+                <span class="tool-desc">Web Testing</span>
+            </div>
+            <div class="tool-item">
+                <span class="tool-icon">🔑</span>
+                <span class="tool-name">Volatility / Sleuth Kit</span>
+                <span class="tool-desc">Forensics</span>
+            </div>
+            <div class="tool-item">
+                <span class="tool-icon">🧬</span>
+                <span class="tool-name">Wireshark / tcpdump</span>
+                <span class="tool-desc">Network Analysis</span>
+            </div>
+            <div class="tool-item">
+                <span class="tool-icon">🔓</span>
+                <span class="tool-name">Hashcat / John</span>
+                <span class="tool-desc">Cracking</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>> CONNECT [SECURE]</h2>
+        <div class="contact-info">
+            <p class="terminal-text">// Got a bug? Have a challenge? Want to collaborate?</p>
+            <div class="contact-item">
+                <a href="mailto:root@elite-hacker.dev" class="contact-link">📧 root@elite-hacker.dev</a>
+            </div>
+            <div class="contact-item">
+                <a href="#" class="contact-link">🐙 GitHub</a> |
+                <a href="#" class="contact-link">💼 LinkedIn</a> |
+                <a href="#" class="contact-link">🐦 Twitter</a> |
+                <a href="#" class="contact-link">HTB Profile</a>
+            </div>
+            <p class="terminal-text gray">Encryption enabled | TOR available</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p class="code-text">// Stay curious. Keep hacking. Break systems ethically.</p>
+        <p class="code-text">root@elite-hacker:~# <span class="blink">_</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+<h2>About Me</h2>
+<div class="about-grid">
+    <div class="about-text">
+        <h3>Senior Full-Stack Developer</h3>
+        <p>
+            With 8+ years of industry experience, I specialize in designing and implementing robust, scalable
+            applications that solve complex business problems.
+        </p>
+        <p>
+            I'm passionate about clean code, innovative solutions, and leveraging emerging technologies to
+            deliver exceptional user experiences.
+        </p>
+    </div>
+    <div>
+        <h3 style="color: var(--primary); text-shadow: 0 0 10px var(--primary); margin-bottom: 2rem;">Tech Stack
+        </h3>
+        <div class="tech-stack">
+            <div class="tech-item">React.js / Vue.js</div>
+            <div class="tech-item">Node.js / Express</div>
+            <div class="tech-item">TypeScript / JavaScript</div>
+            <div class="tech-item">PostgreSQL / MongoDB</div>
+            <div class="tech-item">Docker / Kubernetes</div>
+            <div class="tech-item">AWS / GCP / Azure</div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2>Featured Projects</h2>
+    <div class="projects-grid">
+        <div class="project-card">
+            <h3>Enterprise Analytics Platform</h3>
+            <p>Real-time data visualization platform serving 500K+ users. Built with React, Node.js, and PostgreSQL.
+            </p>
+            <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">AWS</span>
+            </div>
+            <div class="project-links">
+                <a href="#">Live Demo →</a>
+                <a href="#">GitHub →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h3>AI-Powered Recommendation Engine</h3>
+            <p>Microservices-based system using machine learning to deliver personalized recommendations.</p>
+            <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Microservices</span>
+                <span class="tag">Redis</span>
+                <span class="tag">Docker</span>
+            </div>
+            <div class="project-links">
+                <a href="#">Documentation →</a>
+                <a href="#">GitHub →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h3>Cloud-Native Payment Gateway</h3>
+            <p>Kubernetes-orchestrated payment processing system handling 10K+ transactions/second.</p>
+            <div class="project-tags">
+                <span class="tag">Go</span>
+                <span class="tag">Kubernetes</span>
+                <span class="tag">gRPC</span>
+                <span class="tag">Security</span>
+            </div>
+            <div class="project-links">
+                <a href="#">Case Study →</a>
+                <a href="#">GitHub →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+    <h2>Professional Skills</h2>
+    <div class="skills-container">
+        <div class="skill-category">
+            <h3>Frontend Development</h3>
+            <div class="skill-bar">
+                <div class="skill-name">React.js / Vue.js</div>
+                <div class="skill-progress">
+                    <div class="skill-fill" style="--fill: 95%;"></div>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-name">TypeScript & JavaScript</div>
+                <div class="skill-progress">
+                    <div class="skill-fill" style="--fill: 95%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skill-category">
+            <h3>Backend Development</h3>
+            <div class="skill-bar">
+                <div class="skill-name">Node.js / Express</div>
+                <div class="skill-progress">
+                    <div class="skill-fill" style="--fill: 95%;"></div>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-name">Database Design</div>
+                <div class="skill-progress">
+                    <div class="skill-fill" style="--fill: 92%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skill-category">
+            <h3>DevOps & Cloud</h3>
+            <div class="skill-bar">
+                <div class="skill-name">Docker & Kubernetes</div>
+                <div class="skill-progress">
+                    <div class="skill-fill" style="--fill: 90%;"></div>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-name">AWS / Cloud Platforms</div>
+                <div class="skill-progress">
+                    <div class="skill-fill" style="--fill: 88%;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Let's Connect</h2>
+    <div class="contact-info">
+        <p style="font-size: 1.1rem; margin-bottom: 2rem; color: var(--text-light);">
+            I'm always open to discussing new projects and opportunities
+        </p>
+        <div class="contact-item">
+            <a href="mailto:hello@devneo.dev">📧 hello@devneo.dev</a>
+        </div>
+        <div class="contact-item">
+            <a href="tel:+1234567890">📱 +1 (234) 567-890</a>
+        </div>
+        <div class="social-links">
+            <a href="#" title="GitHub">🔗</a>
+            <a href="#" title="LinkedIn">in</a>
+            <a href="#" title="Twitter">𝕏</a>
+            <a href="#" title="Portfolio">⚡</a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 DEV_NEO. All rights reserved.</p>
+    <p style="font-size: 0.85rem;">Crafted with <span style="color: var(--secondary);">❤</span> and <span
+            style="color: var(--primary);">⚡</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+
+</html>
